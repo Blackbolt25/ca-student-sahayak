@@ -1,0 +1,8 @@
+{
+  "name": "CA Student Sahayak",
+  "description": "Prototype student and member support companion grounded in the ICAI Prospectus with a deterministic 4-level escalation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
